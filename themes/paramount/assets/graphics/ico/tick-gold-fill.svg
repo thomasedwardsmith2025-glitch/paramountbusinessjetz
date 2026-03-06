@@ -1,0 +1,41 @@
+
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_257_255" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+<g id="Group">
+<path id="bg" d="M20 0H0V20H20V0Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_257_255)">
+<g id="Group_2">
+<g id="g441">
+<g id="g447">
+<g id="Clip path group">
+<mask id="mask1_257_255" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="20" height="20">
+<g id="clipPath453">
+<path id="path451" d="M0 1.90735e-06H20V20H0V1.90735e-06Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask1_257_255)">
+<g id="g449">
+<g id="g455">
+<path id="path457" d="M19.2187 10C19.2187 15.0914 15.0914 19.2188 10 19.2188C4.90863 19.2188 0.78125 15.0914 0.78125 10C0.78125 4.90863 4.90863 0.781252 10 0.781252C15.0914 0.781252 19.2187 4.90863 19.2187 10Z" fill="url(#paint0_linear_257_255)"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="g443">
+<path id="path445" d="M13.869 7.37944L8.62785 12.6206L6.13281 10.1256" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="square" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_257_255" x1="10" y1="19.2187" x2="10" y2="0.781252" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DBAE6B"/>
+<stop offset="1" stop-color="#B38546"/>
+</linearGradient>
+</defs>
+</svg>
